@@ -8,9 +8,9 @@
       "title": "Industrial HR",
       "department": "Human Resources",
       "location": "Sriperumbudur Industrial Estate (On-site)",
-      "type": "Full-time • Fixed Pay",
+      "type": "Full-time",
       "experience": "10+ years",
-      "summary": "Experienced Industrial HR professional with 10+ years of experience managing plant-level workforce operations, labor compliance, and employee relations at Sriperumbudur Industrial Estate. Compensation: Fixed pay only (no extra benefits).",
+      "summary": "Experienced Industrial HR professional with 10+ years of experience managing plant-level workforce operations, labor compliance, and employee relations at Sriperumbudur Industrial Estate. Compensation package as per industry standards.",
       "responsibilities": [
         "Lead day-to-day industrial HR operations, attendance, shift planning, and workforce coordination",
         "Ensure statutory and labor law compliance across plant operations and maintain audit-ready documentation",
@@ -19,13 +19,13 @@
       "requirements": [
         "10+ years of hands-on Industrial HR experience in manufacturing or industrial environments",
         "Strong knowledge of labor laws, statutory compliance, and factory HR administration",
-        "Ability to work on-site at Sriperumbudur Industrial Estate (Fixed pay only; no extra benefits)"
+        "Ability to work on-site at Sriperumbudur Industrial Estate (compensation as per industry standards)"
       ],
       "tags": [
         "Industrial HR",
         "10+ Years",
         "Sriperumbudur",
-        "Fixed Pay Only"
+        "Industry Standard Pay"
       ],
       "isOpen": true
     },
@@ -34,9 +34,9 @@
       "title": "Digital Marketing",
       "department": "Marketing",
       "location": "Sriperumbudur Industrial Estate (On-site)",
-      "type": "Full-time • Fixed Pay",
+      "type": "Full-time",
       "experience": "2+ years",
-      "summary": "Digital Marketing specialist with 2+ years of experience driving online visibility, lead generation, and social media campaigns for B2B products and services from Sriperumbudur Industrial Estate. Compensation: Fixed pay only (no extra benefits).",
+      "summary": "Digital Marketing specialist with 2+ years of experience driving online visibility, lead generation, and social media campaigns for B2B products and services from Sriperumbudur Industrial Estate. Compensation package as per industry standards.",
       "responsibilities": [
         "Plan and execute SEO, social media, and digital lead-generation campaigns for products and services",
         "Create engaging marketing content, track campaign performance, and optimize conversion metrics",
@@ -45,40 +45,40 @@
       "requirements": [
         "2+ years of proven experience in digital marketing, SEO, social media, and performance tracking",
         "Familiarity with analytics, content planning, and B2B/product marketing channels",
-        "Ability to work on-site at Sriperumbudur Industrial Estate (Fixed pay only; no extra benefits)"
+        "Ability to work on-site at Sriperumbudur Industrial Estate (compensation as per industry standards)"
       ],
       "tags": [
         "Digital Marketing",
         "2+ Years",
         "Sriperumbudur",
-        "Fixed Pay Only"
+        "Industry Standard Pay"
       ],
       "isOpen": true
     },
     {
-      "id": "network-system-administrator-sriperumbudur",
-      "title": "Network & System Administrator",
+      "id": "server-system-administrator-sriperumbudur",
+      "title": "Server & System Administrator",
       "department": "IT & Infrastructure",
       "location": "Sriperumbudur Industrial Estate (On-site)",
-      "type": "Full-time • Fixed Pay",
+      "type": "Full-time",
       "experience": "3+ years",
-      "summary": "Network & System Administrator with 3+ years of experience maintaining on-premise servers, hybrid infrastructure, LAN/WAN networking, and shopfloor connectivity at Sriperumbudur Industrial Estate. Compensation: Fixed pay only (no extra benefits).",
+      "summary": "Server & System Administrator with 3+ years of experience maintaining on-premise servers, hybrid infrastructure, system reliability, and shopfloor connectivity at Sriperumbudur Industrial Estate. Compensation package as per industry standards.",
       "responsibilities": [
-        "Administer and monitor on-premise servers, workstations, backups, and hybrid cloud connectivity",
-        "Configure, troubleshoot, and secure office and industrial LAN/WAN networks, firewalls, and routers",
+        "Administer, harden, and monitor on-premise servers, virtual machines, backups, and hybrid cloud connectivity",
+        "Configure, troubleshoot, and maintain Linux/Windows server environments, storage, and access controls",
         "Provide timely hardware/software support and maintain high uptime for production systems"
       ],
       "requirements": [
-        "3+ years of hands-on experience in network and system administration (Linux/Windows & networking)",
-        "Practical knowledge of TCP/IP, VLANs, VPNs, firewalls, server maintenance, and backup strategies",
-        "Ability to work on-site at Sriperumbudur Industrial Estate (Fixed pay only; no extra benefits)"
+        "3+ years of hands-on experience in server and system administration (Linux/Windows environments)",
+        "Practical knowledge of server maintenance, virtualization, backups, monitoring, and security best practices",
+        "Ability to work on-site at Sriperumbudur Industrial Estate (compensation as per industry standards)"
       ],
       "tags": [
-        "Networking",
+        "Server Admin",
         "SysAdmin",
         "3+ Years",
         "Sriperumbudur",
-        "Fixed Pay Only"
+        "Industry Standard Pay"
       ],
       "isOpen": true
     }
