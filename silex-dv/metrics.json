@@ -1,0 +1,22 @@
+{
+  "updatedAt": "2026-12-27",
+  "deployments": {
+    "total": 3
+  },
+  "factosync": {
+    "cncMachines": 60,
+    "cncMachinesSuffix": "+"
+  },
+  "enterprisepulse": {
+    "activeUsers": 1000,
+    "activeUsersSuffix": "+",
+    "coreModules": 8,
+    "coreModulesSuffix": "+"
+  },
+  "ganeshDepot": {
+    "activeUsers": 25,
+    "activeUsersSuffix": "+",
+    "dailyTransactions": 150,
+    "dailyTransactionsSuffix": "+"
+  }
+}

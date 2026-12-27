@@ -1,0 +1,827 @@
+{
+  "company": "SILEX DV Technologies",
+  "applyEmail": "collab@silexdv.com",
+  "updatedAt": "2026-12-27",
+  "roles": [
+    {
+      "id": "fullstack-angular-engineer",
+      "title": "Full-Stack Software Engineer (Angular & Node.js)",
+      "department": "Product Engineering",
+      "location": "Chennai, India (Hybrid)",
+      "type": "Full-time",
+      "experience": "2–5 years",
+      "summary": "Temporary sample listing #1 for the Product Engineering team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Product Engineering engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "2–5 years of relevant experience in Angular and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "Angular",
+        "TypeScript",
+        "Node.js",
+        "enterprisePulse™"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "iot-telemetry-engineer",
+      "title": "Industrial IoT & Telemetry Engineer",
+      "department": "Industrial IoT",
+      "location": "Chennai, India (On-site / Hybrid)",
+      "type": "Full-time",
+      "experience": "2–4 years",
+      "summary": "Temporary sample listing #2 for the Industrial IoT team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Industrial IoT engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "2–4 years of relevant experience in FactoSync™ and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "FactoSync™",
+        "MQTT",
+        "Python",
+        "Edge IoT"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "vlsi-verification-engineer",
+      "title": "VLSI Design Verification Engineer / Mentor",
+      "department": "Semiconductor & Academy",
+      "location": "Chennai, India / Remote",
+      "type": "Full-time",
+      "experience": "3+ years",
+      "summary": "Temporary sample listing #3 for the Semiconductor & Academy team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Semiconductor & Academy engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "3+ years of relevant experience in SystemVerilog and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "SystemVerilog",
+        "UVM 1.2",
+        "cocotb",
+        "VLSI"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "senior-angular-architect",
+      "title": "Senior Angular Frontend Architect",
+      "department": "Product Engineering",
+      "location": "Chennai, India (Hybrid)",
+      "type": "Full-time",
+      "experience": "5+ years",
+      "summary": "Temporary sample listing #4 for the Product Engineering team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Product Engineering engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "5+ years of relevant experience in Angular 21+ and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "Angular 21+",
+        "Signals",
+        "SSR",
+        "Tailwind CSS"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "backend-nestjs-engineer",
+      "title": "Backend Engineer (Node.js / PostgreSQL)",
+      "department": "Product Engineering",
+      "location": "Chennai, India (Remote)",
+      "type": "Full-time",
+      "experience": "2–4 years",
+      "summary": "Temporary sample listing #5 for the Product Engineering team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Product Engineering engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "2–4 years of relevant experience in Node.js and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "Node.js",
+        "PostgreSQL",
+        "REST",
+        "Redis"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "erp-implementation-specialist",
+      "title": "enterprisePulse™ ERP Implementation Specialist",
+      "department": "Product Engineering",
+      "location": "Coimbatore, India (Hybrid)",
+      "type": "Full-time",
+      "experience": "2–5 years",
+      "summary": "Temporary sample listing #6 for the Product Engineering team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Product Engineering engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "2–5 years of relevant experience in ERP and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "ERP",
+        "WMS",
+        "Inventory",
+        "Onboarding"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "cnc-protocol-engineer",
+      "title": "CNC & PLC Protocol Integration Engineer",
+      "department": "Industrial IoT",
+      "location": "Chennai, India (On-site)",
+      "type": "Full-time",
+      "experience": "2–5 years",
+      "summary": "Temporary sample listing #7 for the Industrial IoT team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Industrial IoT engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "2–5 years of relevant experience in OPC-UA and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "OPC-UA",
+        "Modbus",
+        "Fanuc",
+        "FactoSync™"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "embedded-firmware-engineer",
+      "title": "Embedded Firmware Engineer (C / ESP32 / STM32)",
+      "department": "Industrial IoT",
+      "location": "Chennai, India (On-site)",
+      "type": "Full-time",
+      "experience": "2–4 years",
+      "summary": "Temporary sample listing #8 for the Industrial IoT team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Industrial IoT engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "2–4 years of relevant experience in C/C++ and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "C/C++",
+        "STM32",
+        "RTOS",
+        "UART"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "time-series-data-engineer",
+      "title": "Time-Series Data Pipeline Engineer",
+      "department": "Industrial IoT",
+      "location": "Remote (India)",
+      "type": "Full-time",
+      "experience": "3–5 years",
+      "summary": "Temporary sample listing #9 for the Industrial IoT team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Industrial IoT engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "3–5 years of relevant experience in TimescaleDB and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "TimescaleDB",
+        "Kafka",
+        "Python",
+        "Grafana"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "numpulse-product-engineer",
+      "title": "Full-Stack Engineer — numPulse™ Hospital ERP",
+      "department": "Hospital ERP",
+      "location": "Chennai, India (Hybrid)",
+      "type": "Full-time",
+      "experience": "2–5 years",
+      "summary": "Temporary sample listing #10 for the Hospital ERP team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Hospital ERP engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "2–5 years of relevant experience in numPulse™ and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "numPulse™",
+        "Angular",
+        "HL7/FHIR",
+        "SQL"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "healthcare-domain-analyst",
+      "title": "Healthcare Workflow & Business Analyst",
+      "department": "Hospital ERP",
+      "location": "Chennai, India (Hybrid)",
+      "type": "Full-time",
+      "experience": "2–4 years",
+      "summary": "Temporary sample listing #11 for the Hospital ERP team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Hospital ERP engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "2–4 years of relevant experience in EHR and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "EHR",
+        "Pharmacy",
+        "Billing",
+        "numPulse™"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "hospital-erp-qa-engineer",
+      "title": "QA Automation Engineer (numPulse™)",
+      "department": "Hospital ERP",
+      "location": "Remote (India)",
+      "type": "Full-time",
+      "experience": "1–3 years",
+      "summary": "Temporary sample listing #12 for the Hospital ERP team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Hospital ERP engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "1–3 years of relevant experience in Playwright and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "Playwright",
+        "TypeScript",
+        "API Testing"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "uvm-verification-lead",
+      "title": "Staff Verification Engineer (UVM 1.2)",
+      "department": "Semiconductor & Academy",
+      "location": "Bengaluru / Chennai (Hybrid)",
+      "type": "Full-time",
+      "experience": "6+ years",
+      "summary": "Temporary sample listing #13 for the Semiconductor & Academy team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Semiconductor & Academy engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "6+ years of relevant experience in UVM 1.2 and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "UVM 1.2",
+        "SystemVerilog",
+        "Coverage"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "cocotb-lab-instructor",
+      "title": "Python cocotb Simulation Instructor",
+      "department": "Semiconductor & Academy",
+      "location": "Remote (India)",
+      "type": "Part-time",
+      "experience": "2+ years",
+      "summary": "Temporary sample listing #14 for the Semiconductor & Academy team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Semiconductor & Academy engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "2+ years of relevant experience in cocotb and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "cocotb",
+        "Python",
+        "Verilator",
+        "Mentoring"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "rtl-design-mentor",
+      "title": "RTL Design & Verilog Mentor",
+      "department": "Semiconductor & Academy",
+      "location": "Chennai, India (Hybrid)",
+      "type": "Full-time",
+      "experience": "3+ years",
+      "summary": "Temporary sample listing #15 for the Semiconductor & Academy team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Semiconductor & Academy engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "3+ years of relevant experience in Verilog and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "Verilog",
+        "SystemVerilog",
+        "FPGA"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "cloud-devops-engineer",
+      "title": "DevOps & Multi-Cloud Engineer",
+      "department": "Cloud & DevOps",
+      "location": "Remote (India)",
+      "type": "Full-time",
+      "experience": "2–5 years",
+      "summary": "Temporary sample listing #16 for the Cloud & DevOps team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Cloud & DevOps engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "2–5 years of relevant experience in Docker and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "CI/CD"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "sre-reliability-engineer",
+      "title": "Site Reliability Engineer (SRE)",
+      "department": "Cloud & DevOps",
+      "location": "Chennai, India (Hybrid)",
+      "type": "Full-time",
+      "experience": "3–6 years",
+      "summary": "Temporary sample listing #17 for the Cloud & DevOps team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Cloud & DevOps engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "3–6 years of relevant experience in Linux and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "Linux",
+        "Prometheus",
+        "Terraform",
+        "Nginx"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "security-appsec-engineer",
+      "title": "Application Security Engineer",
+      "department": "Cloud & DevOps",
+      "location": "Remote (India)",
+      "type": "Full-time",
+      "experience": "3+ years",
+      "summary": "Temporary sample listing #18 for the Cloud & DevOps team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Cloud & DevOps engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "3+ years of relevant experience in OWASP and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "OWASP",
+        "RBAC",
+        "IAM",
+        "Node.js"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "ui-ux-product-designer",
+      "title": "Product Designer (UI/UX)",
+      "department": "Product Engineering",
+      "location": "Chennai, India (Hybrid)",
+      "type": "Full-time",
+      "experience": "2–5 years",
+      "summary": "Temporary sample listing #19 for the Product Engineering team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Product Engineering engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "2–5 years of relevant experience in Figma and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "Figma",
+        "Design Systems",
+        "B2B SaaS"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "product-manager-erp",
+      "title": "Product Manager — Manufacturing ERP",
+      "department": "Product Engineering",
+      "location": "Chennai, India (Hybrid)",
+      "type": "Full-time",
+      "experience": "4+ years",
+      "summary": "Temporary sample listing #20 for the Product Engineering team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Product Engineering engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "4+ years of relevant experience in Roadmapping and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "Roadmapping",
+        "ERP",
+        "enterprisePulse™"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "mobile-flutter-engineer",
+      "title": "Mobile Engineer (Flutter / Companion Apps)",
+      "department": "Product Engineering",
+      "location": "Remote (India)",
+      "type": "Full-time",
+      "experience": "2–4 years",
+      "summary": "Temporary sample listing #21 for the Product Engineering team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Product Engineering engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "2–4 years of relevant experience in Flutter and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "Flutter",
+        "Dart",
+        "REST",
+        "Offline-first"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "data-visualization-engineer",
+      "title": "Frontend Data Visualization Engineer",
+      "department": "Industrial IoT",
+      "location": "Remote (India)",
+      "type": "Full-time",
+      "experience": "2–5 years",
+      "summary": "Temporary sample listing #22 for the Industrial IoT team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Industrial IoT engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "2–5 years of relevant experience in Canvas and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "Canvas",
+        "ECharts",
+        "D3",
+        "Angular"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "edge-gateway-qa",
+      "title": "IoT Field Testing & Hardware QA Engineer",
+      "department": "Industrial IoT",
+      "location": "Chennai, India (On-site)",
+      "type": "Full-time",
+      "experience": "1–3 years",
+      "summary": "Temporary sample listing #23 for the Industrial IoT team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Industrial IoT engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "1–3 years of relevant experience in Edge Gateways and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "Edge Gateways",
+        "Modbus",
+        "QA"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "technical-support-engineer",
+      "title": "Enterprise Technical Support Engineer",
+      "department": "Quality & Operations",
+      "location": "Chennai, India (On-site / Shift)",
+      "type": "Full-time",
+      "experience": "1–3 years",
+      "summary": "Temporary sample listing #24 for the Quality & Operations team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Quality & Operations engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "1–3 years of relevant experience in SQL and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "SQL",
+        "Linux",
+        "ERP Support",
+        "SLA"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "qa-manual-automation",
+      "title": "Software QA Engineer (ERP & Web)",
+      "department": "Quality & Operations",
+      "location": "Chennai, India (Hybrid)",
+      "type": "Full-time",
+      "experience": "1–4 years",
+      "summary": "Temporary sample listing #25 for the Quality & Operations team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Quality & Operations engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "1–4 years of relevant experience in Vitest and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "Vitest",
+        "Playwright",
+        "Regression"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "technical-writer",
+      "title": "Technical Writer & Documentation Specialist",
+      "department": "Quality & Operations",
+      "location": "Remote (India)",
+      "type": "Full-time",
+      "experience": "1–3 years",
+      "summary": "Temporary sample listing #26 for the Quality & Operations team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Quality & Operations engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "1–3 years of relevant experience in Docs and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "Docs",
+        "Markdown",
+        "API Guides"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "database-administrator",
+      "title": "PostgreSQL Database Engineer",
+      "department": "Cloud & DevOps",
+      "location": "Chennai, India (Hybrid)",
+      "type": "Full-time",
+      "experience": "3–6 years",
+      "summary": "Temporary sample listing #27 for the Cloud & DevOps team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Cloud & DevOps engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "3–6 years of relevant experience in PostgreSQL and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "PostgreSQL",
+        "Indexing",
+        "Backups"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "ai-workflow-engineer",
+      "title": "Applied AI & Automation Engineer",
+      "department": "Product Engineering",
+      "location": "Remote (India)",
+      "type": "Full-time",
+      "experience": "2–4 years",
+      "summary": "Temporary sample listing #28 for the Product Engineering team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Product Engineering engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "2–4 years of relevant experience in Python and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "Python",
+        "LLMs",
+        "RAG",
+        "APIs"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "customer-success-manager",
+      "title": "Customer Success Manager (Manufacturing)",
+      "department": "Quality & Operations",
+      "location": "Coimbatore / Chennai",
+      "type": "Full-time",
+      "experience": "3+ years",
+      "summary": "Temporary sample listing #29 for the Quality & Operations team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Quality & Operations engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "3+ years of relevant experience in B2B SaaS and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "B2B SaaS",
+        "Manufacturing",
+        "Retention"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "academy-placement-coordinator",
+      "title": "Academy Program & Placement Coordinator",
+      "department": "Semiconductor & Academy",
+      "location": "Chennai, India (On-site)",
+      "type": "Full-time",
+      "experience": "1–3 years",
+      "summary": "Temporary sample listing #30 for the Semiconductor & Academy team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Semiconductor & Academy engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "1–3 years of relevant experience in EdTech and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "EdTech",
+        "VLSI",
+        "Coordination"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "junior-frontend-intern",
+      "title": "Frontend Engineering Intern (Angular)",
+      "department": "Product Engineering",
+      "location": "Chennai, India (Hybrid)",
+      "type": "Internship",
+      "experience": "0–1 years",
+      "summary": "Temporary sample listing #31 for the Product Engineering team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Product Engineering engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "0–1 years of relevant experience in Angular and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "Angular",
+        "HTML/CSS",
+        "TypeScript"
+      ],
+      "isOpen": true
+    },
+    {
+      "id": "iot-support-intern",
+      "title": "Industrial IoT Field Engineering Intern",
+      "department": "Industrial IoT",
+      "location": "Chennai, India (On-site)",
+      "type": "Internship",
+      "experience": "0–1 years",
+      "summary": "Temporary sample listing #32 for the Industrial IoT team at SILEX DV Technologies. Help build, scale, and support our core product platforms and customer deployments.",
+      "responsibilities": [
+        "Collaborate with cross-functional Industrial IoT engineers to deliver roadmap milestones",
+        "Write maintainable, well-documented, and production-ready code or processes",
+        "Participate in reviews, testing, and continuous improvement of deployed systems"
+      ],
+      "requirements": [
+        "0–1 years of relevant experience in IoT and related technologies",
+        "Strong problem-solving, debugging, and communication skills",
+        "Comfort working in a fast-moving, product-focused engineering environment"
+      ],
+      "tags": [
+        "IoT",
+        "Python",
+        "Sensors",
+        "FactoSync™"
+      ],
+      "isOpen": true
+    }
+  ]
+}
