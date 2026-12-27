@@ -4,11 +4,11 @@
     "total": 3
   },
   "factosync": {
-    "cncMachines": 60,
-    "cncMachinesSuffix": "+"
+    "cncMachines": 5,
+    "cncMachinesSuffix": ""
   },
   "enterprisepulse": {
-    "activeUsers": 1000,
+    "activeUsers": 500,
     "activeUsersSuffix": "+",
     "coreModules": 8,
     "coreModulesSuffix": "+"
